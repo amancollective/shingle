@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shingle: answer every roofing lead before your competitor does</title>
+  <meta name="description" content="Shingle texts new roofing leads in seconds, asks the questions that matter for a repair, a replacement or an insurance claim, books the inspection and follows up on every estimate. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#1F282F">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Shingle" width="170" height="53">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/shingle#install-it">Install</a><a href="https://github.com/amancollective/shingle">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Answer every roofing lead before your competitor does. <em>Even when you're on a roof.</em></h1>
+      <p>After a storm, a homeowner fills in three forms and books whoever calls back first. Shingle texts every new lead in seconds, asks the right questions, books the inspection, and follows up on your estimates until there's a yes or no.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/shingle#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Shingle's lead page for Jordan Miller, an insurance claim: texts sent at 7:02 PM asking what the job is, whether water is getting in and the address, two inspection times, and the booking for Wednesday at 12 PM, beside the answers, the leak flagged in red and a form to start estimate follow-ups.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Texts back in seconds</b>From your own Twilio number, as soon as someone sends your quote form or a lead comes in from your ads.</li>
+        <li><b>Asks the right questions</b>Repair, replacement or insurance claim, then only what fits: is water getting in, how old is the roof, have they called their insurer. A leak is flagged in red.</li>
+        <li><b>Books the inspection</b>From your inspection hours, with travel time between, then a reminder the evening before.</li>
+        <li><b>Follows up estimates</b>Texts on day 2, 5 and 10 after you send an estimate, and stops the moment they reply.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Shingle</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect Twilio</b> and your lead sources: your quote page, and anything that can send a webhook, such as Facebook lead ads through Zapier.</li>
+        <li><b>Set your inspection hours.</b> Shingle answers new leads, and you see every conversation and step in when you want.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v shingle-data:/data \
+  -e SHINGLE_PASSWORD='choose-a-long-password' \
+  -e SHINGLE_PUBLIC_URL='https://leads.yourroofing.com' \
+  shingle</pre>
+    </section>
+    <section class="card">
+      <h2>Careful with your name</h2>
+      <p>Shingle texts only people who ticked the box on your form or agreed on the phone, and a STOP reply ends it. It says it's automated when asked. It never makes up a price: it gives a range only if you've written one for that kind of job and turned it on. Anything it doesn't understand goes to you.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Shingle is made by Aman Dudeja. To get it set up for your company, with questions and follow-ups that fit how you sell, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Shingle is open source under the GNU AGPL, version 3. The demo's company, people and texts are made up. Twilio is a trademark of its owner; Shingle isn't made by Twilio or connected with it.</footer>
+</body>
+</html>

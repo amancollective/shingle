@@ -1,0 +1,35 @@
+{
+  "name": "shingle",
+  "version": "1.0.0",
+  "description": "Answers every roofing lead in seconds by text, asks the questions that matter for a repair, a replacement or an insurance claim, books the inspection and follows up on every estimate until there's a yes or no. Uses your own Twilio number, and gives prices only from ranges you approve. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/shingle",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/shingle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/shingle/issues"
+  },
+  "keywords": [
+    "roofing",
+    "lead-response",
+    "sms",
+    "twilio",
+    "home-services",
+    "estimate-follow-up",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

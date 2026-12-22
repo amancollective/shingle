@@ -1,0 +1,27 @@
+# Lets "Deploy to Render" set up Shingle in a few clicks. Your leads and texts are
+# kept on a disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: shingle
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: shingle-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: SHINGLE_PASSWORD
+        generateValue: true
+      - key: SHINGLE_SECRET
+        generateValue: true
+      - key: SHINGLE_DATA_DIR
+        value: /var/data
+      - key: SHINGLE_TRUST_PROXY
+        value: "1"
+      - key: SHINGLE_PUBLIC_URL
+        sync: false
